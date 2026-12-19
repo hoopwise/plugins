@@ -12,12 +12,4 @@ Choose HTML for interactive rankings and game histories, or PNG, SVG or PDF for 
 
 HoopWise renders the chart on its server. No local graphics tools are required. The client must support MCP images or embedded files to deliver the export. For logos, use a compact PNG or a flat SVG with a viewBox and solid hex fills. Convert complex artwork to PNG before importing.
 
-## Install in Claude Code
-
-```
-/plugin install hoopwise --marketplace hoopwise/plugins
-```
-
-For Codex installation and sign-in instructions see the [marketplace guide](https://github.com/hoopwise/plugins#install).
-
 [Privacy](https://www.hoopwise.ai/privacy-policy) · [Terms](https://www.hoopwise.ai/terms-and-conditions) · [Support](https://www.hoopwise.ai/contact)
