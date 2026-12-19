@@ -1,5 +1,6 @@
 {
   "name": "hoopwise",
+  "displayName": "HoopWise",
   "description": "Analyze basketball, configure a team brand kit and create charts with HoopWise.",
   "version": "2.0.0",
   "author": {
