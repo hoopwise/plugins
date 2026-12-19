@@ -1,0 +1,12 @@
+{
+  "name": "hoopwise",
+  "interface": { "displayName": "HoopWise" },
+  "plugins": [
+    {
+      "name": "hoopwise",
+      "source": { "source": "local", "path": "./hoopwise" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

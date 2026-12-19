@@ -1,0 +1,8 @@
+{
+  "name": "hoopwise",
+  "owner": { "name": "HoopWise" },
+  "description": "Basketball analysis and team branding with HoopWise.",
+  "plugins": [
+    { "name": "hoopwise", "source": "./hoopwise", "description": "Basketball analysis and branded charts using HoopWise data." }
+  ]
+}

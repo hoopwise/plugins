@@ -1,0 +1,20 @@
+{
+  "name": "hoopwise",
+  "description": "Analyze basketball, configure a team brand kit and create charts with HoopWise.",
+  "version": "1.0.3",
+  "author": { "name": "HoopWise" },
+  "homepage": "https://hoopwise.ai",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HoopWise",
+    "shortDescription": "Basketball analysis and branded charts",
+    "developerName": "HoopWise",
+    "brandColor": "#ff5e1a",
+    "defaultPrompt": [
+      "Set up our chart branding.",
+      "Compare two players using HoopWise.",
+      "Create a branded chart of team scoring trends."
+    ]
+  }
+}
