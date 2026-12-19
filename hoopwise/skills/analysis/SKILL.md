@@ -15,7 +15,7 @@ Read metric definitions when units or qualification are unclear. Preserve return
 
 ## Verify comparisons before writing
 
-Calculate first. Prefer a scoped aggregate or a local calculation to adding up long lists in prose. For complete scoring histories, save a JSON object mapping team names to chronological integer score lists and run `python scripts/team_scoring.py scores.json --last N` with the requested window. Reconcile totals, game counts, all tied ranks and names before reporting. Teams short of N games are excluded from that window. Count unique game IDs when available. Team appearances count both sides. Use `--complete-league` only with evidence of both sides of every game exactly once.
+Calculate first. Prefer a scoped aggregate. For complete scoring histories call `summarize_team_scoring` with `teams` containing each unique `label` and chronological integer `scores`. Set `last` to the requested window. Reconcile totals, game counts, all tied ranks and names before reporting. Teams short of N games are excluded from that window. Count unique game IDs when available. Team appearances count both sides. Use `completeLeague: true` only with evidence of both sides of every game exactly once.
 
 When comparing percentages, compute each numerator divided by its denominator first. Sort the resulting rates before naming a leader. Give only the verified conclusion, with the original makes and attempts. Zero makes from positive attempts is a valid zero rate. If either denominator is zero or missing, open with the fact that the rates cannot be ranked. Give any defined rates as standalone observations. Never describe one as higher or lower in that comparison.
 
