@@ -2,6 +2,10 @@
   "name": "hoopwise",
   "description": "Analyze basketball, configure a team brand kit and create charts with HoopWise.",
   "version": "2.0.0",
-  "author": { "name": "HoopWise" },
-  "homepage": "https://hoopwise.ai"
+  "author": {
+    "name": "HoopWise"
+  },
+  "homepage": "https://hoopwise.ai",
+  "privacyPolicyUrl": "https://www.hoopwise.ai/privacy-policy",
+  "repository": "https://github.com/hoopwise/plugins"
 }
