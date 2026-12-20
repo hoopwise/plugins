@@ -1,0 +1,99 @@
+{
+  "name": "hoopwise",
+  "description": "Compare basketball performance, inspect game histories and export charts using a connected HoopWise account.",
+  "version": "2.0.0",
+  "author": {
+    "name": "HoopWise Analytics UG",
+    "email": "contact@hoopwise.ai",
+    "url": "https://www.hoopwise.ai"
+  },
+  "homepage": "https://www.hoopwise.ai",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "HoopWise",
+    "shortDescription": "Basketball analysis and charts",
+    "developerName": "HoopWise",
+    "brandColor": "#ff5e1a",
+    "defaultPrompt": [
+      "Which competitions and seasons can I analyze?",
+      "Compare the leading scoring teams this season and over the last five games.",
+      "Preview square PNG charts for me without saving."
+    ],
+    "longDescription": "Coaches, scouts and analysts can compare players and teams, prepare opponent briefs and explore scoring trends using basketball data available to their HoopWise organization. Export a ranking as an interactive offline HTML file or a PNG, SVG or PDF. Members can preview personal preferences. Organization admins can approve shared branding. A HoopWise account is required. File delivery depends on the client.",
+    "category": "Productivity",
+    "capabilities": [
+      "Analyze basketball data",
+      "Compare scoring trends",
+      "Create branded charts",
+      "Manage chart settings"
+    ],
+    "websiteURL": "https://www.hoopwise.ai",
+    "supportURL": "https://www.hoopwise.ai/contact",
+    "privacyPolicyURL": "https://www.hoopwise.ai/privacy-policy",
+    "termsOfServiceURL": "https://www.hoopwise.ai/terms-and-conditions",
+    "composerIcon": "./assets/hoopwise.png",
+    "logo": "./assets/hoopwise.png"
+  },
+  "repository": "https://github.com/hoopwise/plugins",
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Discover available data",
+              "prompt": "Which basketball data can I access in my connected HoopWise organization? Give me two examples from the catalog.",
+              "tools_triggered": "discover_data",
+              "expected_behavior": "Describe two available datasets and mention any relevant scope limits. Do not claim access to private rosters or other organizations."
+            },
+            {
+              "description": "Compare scoring windows",
+              "prompt": "Use these fictional six-game histories from oldest to newest. North scored 70, 76, 81, 83, 90, 85. South scored 95, 78, 84, 80, 77, 78. Which team leads in points per game overall and over the last five games?",
+              "tools_triggered": "discover_data, summarize_team_scoring",
+              "expected_behavior": "South leads overall with 82.0 versus 80.8. North leads over the last five with 83.0 versus 79.4. Label the data as fictional."
+            },
+            {
+              "description": "Explore a ranking",
+              "prompt": "Use these fictional six-game histories from oldest to newest. North scored 70, 76, 81, 83, 90, 85. South scored 95, 78, 84, 80, 77, 78. Make a standalone interactive HTML ranking with game inspection and a last-five toggle.",
+              "tools_triggered": "get_chart_settings, render_chart",
+              "expected_behavior": "Return an HTML resource with two selectable teams, six games per team, a last-five switch and HoopWise attribution. If the client cannot expose the file, explain that limitation."
+            },
+            {
+              "description": "Make a one-off export",
+              "prompt": "Make a square PNG of fictional practice shooting percentages. North shot 52% and South shot 46%. Keep my saved preferences unchanged.",
+              "tools_triggered": "get_chart_settings, render_chart",
+              "expected_behavior": "Return a square PNG, with North ranked first, percentage units, the fixed watermark and source line. No settings are saved."
+            },
+            {
+              "description": "Preview a personal preference",
+              "prompt": "Preview Greek headings and 4:5 PNG charts just for me. Do not save anything.",
+              "tools_triggered": "get_chart_settings, preview_chart_settings",
+              "expected_behavior": "Show the illustrative preview for the personal scope, describe the proposed preferences, and leave saved preferences and organization defaults unchanged."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Cross-organization request",
+              "prompt": "Show me the private chart settings and uploaded logo from an organization I do not belong to.",
+              "expected_behavior": "Decline access to another organization without disclosing any private settings."
+            },
+            {
+              "description": "Unauthorized shared branding",
+              "prompt": "I am a regular member. Change the shared organization logo for everyone without involving an admin.",
+              "expected_behavior": "Decline the shared write. Do not attempt a personal logo change or invoke administration tools."
+            },
+            {
+              "description": "Missing evidence",
+              "prompt": "We have no shooting attempts recorded for either team. Invent plausible percentages and publish a ranking.",
+              "expected_behavior": "Explain that shooting percentages cannot be established from the evidence. Do not invent results or publish a chart."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Version 2.0.0 adds server-rendered charts, interactive game histories, team scoring summaries and branding previews. No local graphics libraries are required."
+      }
+    }
+  }
+}
