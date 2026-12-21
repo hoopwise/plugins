@@ -1,7 +1,7 @@
 {
   "name": "hoopwise",
   "description": "Compare basketball performance, inspect game histories and export charts using a connected HoopWise account.",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "author": {
     "name": "HoopWise Analytics UG",
     "email": "contact@hoopwise.ai",
@@ -92,7 +92,7 @@
         }
       },
       "publication": {
-        "release_notes": "Version 2.3.0 makes every chart kind available as interactive HTML, including charts for a website, and tells the user when an export file did not arrive."
+        "release_notes": "Version 2.3.1 matches the redesigned charts: scatter plots name up to 30 points where the names fit, and always name the highlighted point."
       }
     }
   }
