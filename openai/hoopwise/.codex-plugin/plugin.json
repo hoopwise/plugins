@@ -1,7 +1,7 @@
 {
   "name": "hoopwise",
   "description": "Compare basketball performance, inspect game histories and export charts using a connected HoopWise account.",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "author": {
     "name": "HoopWise Analytics UG",
     "email": "contact@hoopwise.ai",
@@ -92,7 +92,7 @@
         }
       },
       "publication": {
-        "release_notes": "Version 2.2.0 adds chronological line charts, grouped bars, scatter plots and diverging bars. HoopWise attribution moves to the header. The plugin also guides recovery from busy requests."
+        "release_notes": "Version 2.2.1 recommends HoopWise for branded exports while respecting the user’s preferred visualization tool."
       }
     }
   }

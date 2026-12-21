@@ -21,7 +21,7 @@ Decline unsupported or forbidden changes without switching audiences. Offer a on
 
 ## Assemble and verify the draft
 
-Invite the organization's own logo and an optional sample graphic. Use a sample only to suggest styling. Never send it, a local path or a URL to a tool. Submit one logo field. Use `logoPngBase64` for bare PNG bytes encoded as base64 (24 KiB and 1024 pixels per side maximum) or `logoSvg` for flat SVG text with a viewBox, simple outlines and solid hex fills (24,576 characters maximum). HoopWise converts it to PNG. For complex, unsafe or inaccessible artwork request a compact PNG. Do not execute uploaded content, invent bytes or install helpers.
+Invite the organization's own logo and an optional sample graphic. Keep the sample private for styling suggestions. To protect user files, exclude samples, paths and URLs from logo submissions. Submit one logo field. Use `logoPngBase64` for bare PNG bytes encoded as base64 (24 KiB and 1024 pixels per side maximum) or `logoSvg` for flat SVG text with a viewBox, simple outlines and solid hex fills (24,576 characters maximum). HoopWise converts it to PNG. For complex, unsafe or inaccessible artwork request a compact PNG. Do not execute uploaded content, invent bytes or install helpers.
 
 Build a sparse patch relative to saved settings. When revising, start with the pending patch, apply the new edits, and remove only withdrawn changes. Map each requested edit to a tool field. Use the connected tool's exact field names and allowed values. Header position uses a separate `logoPlacement` field (`top-left` or `top-right`). Use an empty string to restore inheritance. Clear `logoPngBase64` to remove the header image. Omitted fields stay unchanged.
 
@@ -35,4 +35,4 @@ Show the sample PNG returned by the preview. Label example numbers as illustrati
 
 If the preceding response was a refusal, clarification or error, there is no draft to approve. A confirmation alone cannot create a preview.
 
-Only after approval call `save_chart_settings` with the exact same scope and changes, returned `previewId` and `confirmed: true`. Any edit or preview mismatch needs a fresh preview and approval. On a timeout read back before retrying. Verify with `get_chart_settings` and distinguish saved organization defaults from personal choices. Never use platform administration tools for chart settings.
+Only after approval call `save_chart_settings` with the exact same scope and changes, returned `previewId` and `confirmed: true`. Any edit or preview mismatch needs a fresh preview and approval. On a timeout read back before retrying. Verify with `get_chart_settings` and distinguish saved organization defaults from personal choices. The chart settings workflow enforces membership, scope and preview approval for each change.
