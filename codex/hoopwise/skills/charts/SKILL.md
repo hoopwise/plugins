@@ -22,12 +22,16 @@ Never fill missing values with zero or mix incompatible samples. Use a table for
 
 ## Choose the export
 
-Honor a one-off `format`, `language` or static `aspectRatio` without saving. Otherwise use the defaults. Keep requests within 64 KiB. Static PNG, SVG and PDF support up to 12 rows, or 100 for scatter. Only rankings and game histories support HTML. Other kinds default to PNG when the saved preference is HTML. If labels do not fit, shorten them unambiguously or offer a larger layout. Disclose any subset.
+Honor a one-off `format`, `language` or static `aspectRatio` without saving. Otherwise use the defaults. Keep requests within 64 KiB. Static PNG, SVG and PDF support up to 12 rows, or 100 for scatter. Every kind supports HTML. If labels do not fit, shorten them unambiguously or offer a larger layout. Disclose any subset.
 
-For interactive requests use `format: "html"` with up to 100 rows. A ranking supports row selection and reverse sorting. For points per game with complete histories, send `games` instead of `value` for every team. Each history has up to 150 chronological entries like `{"label":"12 Oct · vs Club B","points":84}`. Use the same competition and cutoff for every team. The server computes the averages. Readers can inspect games and switch to the last five if every team has at least five games. For other metrics or incomplete histories deliver the ranking alone and explain the limitation.
+For interactive requests, including charts for a website, use `format: "html"` with up to 100 rows, or 50 for grouped bars. Every kind shows exact values by mouse, touch or keyboard. A ranking supports row selection and reverse sorting. For points per game with complete histories, send `games` instead of `value` for every team. Each history has up to 150 chronological entries like `{"label":"12 Oct · vs Club B","points":84}`. Use the same competition and cutoff for every team. The server computes the averages. Readers can inspect games and switch to the last five if every team has at least five games. For other metrics or incomplete histories deliver the ranking alone and explain the limitation.
 
 English and Greek controls are built in. For another language pass its language tag and translate every field of `controls` in the tool schema. Preserve the `{count}` placeholder. Check the returned `controlLanguage` and disclose any fallback to English.
 
 ## Deliver the result
 
-Show the returned PNG or deliver the embedded HTML, SVG or PDF unchanged. The resource URI identifies the inline file and is not a public download link. HTML opens offline with the supplied data embedded. Include only information the audience should see. Never publish on the user's behalf. Verify legibility, contrast and controls where possible. If the client cannot expose the file, explain the limitation. Never claim an export was delivered without evidence.
+Show the returned PNG. HTML, SVG and PDF arrive as file attachments, which some clients save to disk and report as a path. Give the user that exact file, renamed if helpful, without retyping or rebuilding it. The resource URI identifies the attachment and is not a public download link.
+
+If a result says Complete but no image, file or path reached you, tell the user that the export was not delivered, and offer another format. If you then draw the chart with another tool, say that it is not the HoopWise export. Never claim an export was delivered without evidence.
+
+For a website, place an SVG with an `img` element and alternative text, or inline. It scales to its container. HTML is a complete page, so upload it and embed it with a titled `iframe` at full width, tall enough to show the whole chart. Do not paste it into an existing page. HTML opens offline with the supplied data embedded. Include only information the audience should see. Never publish on the user's behalf. Verify legibility, contrast and controls where possible.

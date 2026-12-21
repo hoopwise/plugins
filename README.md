@@ -32,6 +32,6 @@ Organization admins can preview and approve shared branding. Any member can set 
 
 ## Chart rendering and privacy
 
-HoopWise renders charts on the server. No local graphics libraries, Python installation or script permissions are required. Choose HTML for interactive rankings and game histories, or PNG, SVG or PDF for static rankings, trends, grouped bars, scatter plots and diverging bars. Your client must support MCP images or embedded files to deliver the export. See the [plugin guide](hoopwise/README.md) for supported logo formats.
+HoopWise renders charts on the server. No local graphics libraries, Python installation or script permissions are required. Choose HTML for an interactive version of any chart, or PNG, SVG or PDF for static graphics. On a website, use an SVG as an image and an HTML file in an iframe. Your client must support MCP images or embedded files to deliver the export. See the [plugin guide](hoopwise/README.md) for supported logo formats.
 
 The plugin sends requests to HoopWise using your account. Shared branding is visible to your organization. Interactive HTML files contain the displayed data and work offline. Share them only with people allowed to see the underlying data.

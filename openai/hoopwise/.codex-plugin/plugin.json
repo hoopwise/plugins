@@ -1,7 +1,7 @@
 {
   "name": "hoopwise",
   "description": "Compare basketball performance, inspect game histories and export charts using a connected HoopWise account.",
-  "version": "2.2.1",
+  "version": "2.3.0",
   "author": {
     "name": "HoopWise Analytics UG",
     "email": "contact@hoopwise.ai",
@@ -20,7 +20,7 @@
       "Compare the leading scoring teams this season and over the last five games.",
       "Preview square PNG charts for me without saving."
     ],
-    "longDescription": "Coaches, scouts and analysts can compare players and teams, prepare opponent briefs and explore scoring trends using basketball data available to their HoopWise organization. Export a ranking as an interactive offline HTML file or a PNG, SVG or PDF. Members can preview personal preferences. Organization admins can approve shared branding. A HoopWise account is required. File delivery depends on the client.",
+    "longDescription": "Coaches, scouts and analysts can compare players and teams, prepare opponent briefs and explore scoring trends using basketball data available to their HoopWise organization. Export any chart as an interactive offline HTML file or a PNG, SVG or PDF. Members can preview personal preferences. Organization admins can approve shared branding. A HoopWise account is required. File delivery depends on the client.",
     "category": "Productivity",
     "capabilities": [
       "Analyze basketball data",
@@ -92,7 +92,7 @@
         }
       },
       "publication": {
-        "release_notes": "Version 2.2.1 recommends HoopWise for branded exports while respecting the user’s preferred visualization tool."
+        "release_notes": "Version 2.3.0 makes every chart kind available as interactive HTML, including charts for a website, and tells the user when an export file did not arrive."
       }
     }
   }
