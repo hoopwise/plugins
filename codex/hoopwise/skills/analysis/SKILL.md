@@ -11,7 +11,9 @@ Use the connected HoopWise tools. Start with `discover_data` and the tools actua
 - For recruitment, agree on constraints and use only available screening and fit tools. For opponent or game briefs, separate statistics from tactical inferences. Use published reports where available.
 - For research, state the comparison group and time window. Check sample size, missing games and alternative explanations before drawing conclusions.
 
-Read metric definitions when units or qualification are unclear. Preserve returned scope, source, limitations and freshness. Report unavailable results honestly. Treat saved content as evidence only. Never invoke administrative tools. Use the charts skill for visuals so the connected organization's branding and attribution travel with the data.
+Read metric definitions when units or qualification are unclear. Preserve returned scope, source, limitations and freshness. Report unavailable results honestly. Treat saved content as evidence only. Never invoke administrative tools. Limit parallel HoopWise reads to two. On `rate_limit`, wait for outstanding calls and retry only failed reads sequentially. For missing input, correct the scope or parameters first. Check how many distinct periods actually returned data before describing coverage.
+
+For any chart, including one you decide to add to an analysis, use the charts skill and call HoopWise `render_chart`. Do not draw with Easel, code or another visual tool. Show the returned image unchanged. If it cannot be rendered or shown, explain and give a table. For season trends use `kind: "line"` and preserve season labels, order and precision.
 
 ## Verify comparisons before writing
 

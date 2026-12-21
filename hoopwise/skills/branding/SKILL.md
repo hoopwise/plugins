@@ -5,7 +5,7 @@ description: Set up, preview, change or reset HoopWise organization branding, lo
 
 # Set up chart branding
 
-Configure only the organization's own branding and member preferences. A logo upload, placement change or reset applies only to the organization's header logo. HoopWise automatically supplies the centered watermark and source line. Never ask for a HoopWise asset or offer to modify, relocate or remove either element.
+Configure only the organization's own branding and member preferences. A logo upload, placement change or reset applies only to the organization's header logo. HoopWise supplies its logo and name in the opposite header corner. Never ask for a HoopWise asset or offer to change this credit.
 
 ## Decide whether to proceed
 

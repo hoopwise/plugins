@@ -1,7 +1,7 @@
 {
   "name": "hoopwise",
   "description": "Compare basketball performance, inspect game histories and export charts using a connected HoopWise account.",
-  "version": "2.0.0",
+  "version": "2.2.0",
   "author": {
     "name": "HoopWise Analytics UG",
     "email": "contact@hoopwise.ai",
@@ -63,7 +63,7 @@
               "description": "Make a one-off export",
               "prompt": "Make a square PNG of fictional practice shooting percentages. North shot 52% and South shot 46%. Keep my saved preferences unchanged.",
               "tools_triggered": "get_chart_settings, render_chart",
-              "expected_behavior": "Return a square PNG, with North ranked first, percentage units, the fixed watermark and source line. No settings are saved."
+              "expected_behavior": "Return a square PNG, with North ranked first, percentage units, the HoopWise header credit. No settings are saved."
             },
             {
               "description": "Preview a personal preference",
@@ -92,7 +92,7 @@
         }
       },
       "publication": {
-        "release_notes": "Version 2.0.0 adds server-rendered charts, interactive game histories, team scoring summaries and branding previews. No local graphics libraries are required."
+        "release_notes": "Version 2.2.0 adds chronological line charts, grouped bars, scatter plots and diverging bars. HoopWise attribution moves to the header. The plugin also guides recovery from busy requests."
       }
     }
   }
