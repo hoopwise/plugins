@@ -15,7 +15,7 @@ Write a short `title` that states the main comparison or a takeaway supported by
 
 - Use `kind: "line"` for trends with one or two metrics in the same units. Keep the actual period labels in chronological order and preserve decimal precision. Example fragment: `{"kind":"line","series":["Home","Away"],"rows":[{"label":"2023-24","values":[88.4,81.7]},{"label":"2024-25","values":[85.2,86.1]}]}`.
 - Use `kind: "grouped"` for two side-by-side bars per category with the same series and values structure.
-- Use `kind: "scatter"` for relationships. Supply two axis names with units in `series` (x then y) and numeric [x,y] pairs in each row's `values`. Only the highlighted point gets a name.
+- Use `kind: "scatter"` for relationships. Supply two axis names with units in `series` (x then y) and numeric [x,y] pairs in each row's `values`. Up to 30 points get names where they fit, and the highlighted point always does.
 - Use `kind: "diverging"` for differences around zero. For this and default rankings send one numeric `value` per label and omit `series`. Rankings sort highest first. Other charts preserve row order.
 
 Never fill missing values with zero or mix incompatible samples. Use a table for gaps that would make a line misleading.
